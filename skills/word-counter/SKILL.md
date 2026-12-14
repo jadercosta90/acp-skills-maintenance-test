@@ -15,3 +15,5 @@ Conta palavras, linhas e caracteres de um arquivo de texto UTF-8.
 3. Responda com os tres numeros e o caminho do JSON gerado.
 
 O script nao usa rede nem pacotes de fora: so a biblioteca padrao do Python.
+
+Versão 2: a saída também traz o número de parágrafos (`paragraphs`).
